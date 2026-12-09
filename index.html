@@ -26,21 +26,22 @@
     header p { margin: 0; color: var(--muted); font-size: 1.075rem; }
     section { margin-top: 1.4rem; }
     h2 { font-size: 1.14rem; line-height: 1.2; color: var(--green); margin: 0 0 .55rem; }
-    ul { list-style: none; margin: 0; padding: 0; display: grid; gap: .5rem; }
-    a {
-      display: block;
+    .references { list-style: none; margin: 0; padding: 0; display: grid; gap: .5rem; }
+    .reference {
+      min-width: 0;
       padding: .7rem .9rem;
       border: 1px solid var(--border);
       border-left: .23rem solid var(--green);
       border-radius: .25rem;
       background: #fff;
-      color: var(--green);
-      text-decoration: none;
     }
-    a strong { display: block; font-size: 1rem; line-height: 1.35; }
-    a span { display: block; color: var(--muted); font-size: .9rem; margin-top: .19rem; }
-    a:hover { background: #e6f1eb; }
-    a:hover strong, a:focus-visible strong { text-decoration: underline; }
+    .citation { margin: 0; padding-left: .85rem; text-indent: -.85rem; }
+    .citation a, .reference-note a {
+      color: var(--green);
+      overflow-wrap: anywhere;
+      text-underline-offset: .16em;
+    }
+    .reference-note { margin: .4rem 0 0 .85rem; color: var(--muted); font-size: .9rem; }
     a:focus-visible { outline: 3px solid #015952; outline-offset: 3px; }
     @media (max-width: 36rem) { main { margin-top: 1rem; } }
   </style>
@@ -53,20 +54,39 @@
     </header>
     <section aria-labelledby="articulos">
       <h2 id="articulos">Artículos científicos</h2>
-      <ul>
-          <li><a href="https://doi.org/10.18867/ris.109.601"><strong>Red sismológica del CICESE y tiempos de aviso</strong><span>Arregui Ojeda et al. (2022) · Ingeniería Sísmica</span></a></li>
-          <li><a href="https://doi.org/10.56519/tj1q7g97"><strong>Sensores sísmicos en zonas vulnerables de Ecuador</strong><span>Morales Guamán et al. (2025) · InvestiGo</span></a></li>
-          <li><a href="https://funvisisinvestigacion.blogspot.com/2025/08/estimacion-de-valores-de-vs30-por.html"><strong>Vs30 y microzonificación sísmica del área metropolitana de Mérida</strong><span>Saavedra, Schmitz y Rondón (2025) · Resumen de los autores</span></a></li>
-          <li><a href="https://revistaoac-cal.oncti.gob.ve/index.php/ODC/article/view/541"><strong>Vulnerabilidad sísmica y rehabilitación de edificaciones</strong><span>González B., López y López (2026) · Observador del Conocimiento</span></a></li>
+      <ul class="references">
+        <li class="reference">
+          <p class="citation">Arregui Ojeda, S., Núñez Leal, A., Vidal Villegas, J. A., Mendoza Garcilazo, L., Díaz de Cossío Batani, G., Farfán Sánchez, F., Gálvez Valdez, O., Méndez Figueroa, I., Orozco León, L., &amp; Sánchez Rodríguez, J. (2022). Evaluación del potencial de la red sismológica del CICESE para su aplicación en un sistema de alerta sísmica temprana para el norte de Baja California. <cite>Revista Ingeniería Sísmica</cite>, (109), 28–46. <a href="https://doi.org/10.18867/ris.109.601">https://doi.org/10.18867/ris.109.601</a></p>
+        </li>
+        <li class="reference">
+          <p class="citation">González B., R., López, O. A., &amp; López, L. (2025). Reducción de la vulnerabilidad sísmica y rehabilitación integral de edificaciones educativas en Venezuela. <cite>Observador del Conocimiento, 10</cite>(4), 77–98. <a href="https://revistaoac-cal.oncti.gob.ve/index.php/ODC/article/view/541">https://revistaoac-cal.oncti.gob.ve/index.php/ODC/article/view/541</a></p>
+          <p class="reference-note">Año del fascículo: 2025. Publicado en el portal de la revista en 2026.</p>
+        </li>
+        <li class="reference">
+          <p class="citation">Morales Guamán, K. P., López Ramos, M. P., Moposita Lasso, R. M., &amp; Barragán Torres, R. A. (2025). Modelo de implementación de sensores sísmicos en zonas vulnerables de Ecuador para la prevención de desastres naturales. <cite>Revista Científica Multidisciplinaria InvestiGo, 6</cite>(16), 666–676. <a href="https://doi.org/10.56519/tj1q7g97">https://doi.org/10.56519/tj1q7g97</a></p>
+        </li>
+        <li class="reference">
+          <p class="citation">Saavedra, M., Schmitz, M., &amp; Rondón, F. (2025). Estimación de valores de Vs30 por topografía en el Área Metropolitana de Mérida como aporte a la microzonificación sísmica de la región. <cite>Observador del Conocimiento, 10</cite>(4), 65–75. <a href="https://revistaoac-cal.oncti.gob.ve/index.php/ODC/article/view/540">https://revistaoac-cal.oncti.gob.ve/index.php/ODC/article/view/540</a></p>
+          <p class="reference-note"><a href="https://funvisisinvestigacion.blogspot.com/2025/08/estimacion-de-valores-de-vs30-por.html">Resumen de los autores en Funvisis</a></p>
+        </li>
       </ul>
     </section>
     <section aria-labelledby="fuentes">
       <h2 id="fuentes">Fuentes complementarias</h2>
-      <ul>
-          <li><a href="https://eldiario.com/2026/03/04/plan-de-racionamiento-electrico-en-el-estado-merida/"><strong>Plan de racionamiento eléctrico en Mérida</strong><span>El Diario (2026)</span></a></li>
-          <li><a href="https://www.fundacionmuyinteresante.org/sistemas-de-alerta-sismica-temprana-podemos-ser-mas-rapidos-que-un-terremoto.html"><strong>Sistemas de alerta sísmica temprana y ondas P y S</strong><span>Escudero Palencia (2026) · Fundación Muy Interesante</span></a></li>
-          <li><a href="https://www.infobae.com/mexico/2026/09/09/simulacro-2026-se-deben-tener-datos-moviles-o-internet-para-que-suene-mi-alarma-el-19-de-septiembre/"><strong>Alertas a celulares en el simulacro de México</strong><span>Márquez (2026) · Infobae</span></a></li>
-          <li><a href="https://www.ntn24.com/noticias-actualidad/funvisis-registra-temblor-de-3-6-de-magnitud-y-una-profundidad-de-apenas-5-kilometros-este-jueves-cerca-de-merida-en-venezuela-645280"><strong>Sismo del 27 de agosto de 2026 cerca de Mérida</strong><span>NTN24 (2026) · Reporte que cita a Funvisis</span></a></li>
+      <ul class="references">
+        <li class="reference">
+          <p class="citation">Aure, Y. (2026, 4 de marzo). <cite>Aplicarán un plan de racionamiento eléctrico en el estado Mérida</cite>. El Diario. <a href="https://eldiario.com/2026/03/04/plan-de-racionamiento-electrico-en-el-estado-merida/">https://eldiario.com/2026/03/04/plan-de-racionamiento-electrico-en-el-estado-merida/</a></p>
+        </li>
+        <li class="reference">
+          <p class="citation">Escudero Palencia, L. (2026, 28 de mayo). <cite>Sistemas de alerta sísmica temprana: ¿Podemos ser más rápidos que un terremoto?</cite> Fundación Muy Interesante. <a href="https://doi.org/10.66806/fundacion_muyinteresante.622948">https://doi.org/10.66806/fundacion_muyinteresante.622948</a></p>
+          <p class="reference-note"><a href="https://www.fundacionmuyinteresante.org/sistemas-de-alerta-sismica-temprana-podemos-ser-mas-rapidos-que-un-terremoto.html">Artículo en Fundación Muy Interesante</a></p>
+        </li>
+        <li class="reference">
+          <p class="citation">Márquez, C. (2026, 9 de septiembre). <cite>Simulacro 2026: ¿Se deben tener datos móviles o internet para que suene mi alerta hoy 19 de septiembre?</cite> Infobae. <a href="https://www.infobae.com/mexico/2026/09/09/simulacro-2026-se-deben-tener-datos-moviles-o-internet-para-que-suene-mi-alarma-el-19-de-septiembre/">https://www.infobae.com/mexico/2026/09/09/simulacro-2026-se-deben-tener-datos-moviles-o-internet-para-que-suene-mi-alarma-el-19-de-septiembre/</a></p>
+        </li>
+        <li class="reference">
+          <p class="citation">Redacción NTN24. (2026, 27 de agosto). <cite>Funvisis registra temblor de 3,6 de magnitud y una profundidad de apenas 5 kilómetros este jueves cerca de Mérida en Venezuela</cite>. NTN24. <a href="https://www.ntn24.com/noticias-actualidad/funvisis-registra-temblor-de-3-6-de-magnitud-y-una-profundidad-de-apenas-5-kilometros-este-jueves-cerca-de-merida-en-venezuela-645280">https://www.ntn24.com/noticias-actualidad/funvisis-registra-temblor-de-3-6-de-magnitud-y-una-profundidad-de-apenas-5-kilometros-este-jueves-cerca-de-merida-en-venezuela-645280</a></p>
+        </li>
       </ul>
     </section>
   </main>
